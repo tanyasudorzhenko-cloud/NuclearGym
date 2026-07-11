@@ -1,0 +1,980 @@
+{
+  "1": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "2": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "3": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "4": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "5": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "6": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "7": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": false
+  },
+  "8": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "9": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "10": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "11": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "12": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "13": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "14": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "15": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": false
+  },
+  "16": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "17": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "18": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "19": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "20": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "21": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "22": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "23": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "24": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "25": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "26": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": false
+  },
+  "27": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "28": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "29": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": true
+  },
+  "30": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "31": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "32": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "33": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "34": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "35": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "36": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": false
+  },
+  "37": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "38": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "39": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "40": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "41": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "42": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "43": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "44": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "45": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "46": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "47": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "48": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "49": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": false
+  },
+  "50": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "51": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "52": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "53": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "54": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "55": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "56": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "57": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "58": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "59": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "60": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "61": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": false
+  },
+  "62": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": true
+  },
+  "63": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "64": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "65": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "66": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "67": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "68": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "69": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "70": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "71": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": true
+  },
+  "72": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "73": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "74": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "75": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "76": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "77": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "78": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "79": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "80": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": true
+  },
+  "81": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "82": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "83": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "84": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "85": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "86": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "87": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": true
+  },
+  "88": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "89": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "90": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "91": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "92": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "93": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "94": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "95": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "96": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "97": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "98": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": true
+  },
+  "99": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "100": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "101": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "102": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "103": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": false
+  },
+  "104": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "105": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "106": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "107": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "108": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "109": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "110": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "111": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "112": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "113": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "114": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": true
+  },
+  "115": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": false
+  },
+  "116": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "117": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "118": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "119": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "120": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "121": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "122": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "123": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "124": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": true
+  },
+  "125": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "126": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "127": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "128": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": false
+  },
+  "129": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "130": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "131": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "132": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "133": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "134": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "135": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "136": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "137": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "138": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": false
+  },
+  "139": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "140": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "141": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "142": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "143": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "144": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "145": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "146": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "147": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "148": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "149": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": false
+  },
+  "150": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "151": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "152": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "153": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "154": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "155": {
+    "fuel": true,
+    "or": true,
+    "knv": false,
+    "tp": true
+  },
+  "156": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "157": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": false
+  },
+  "158": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "159": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "160": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "161": {
+    "fuel": true,
+    "or": false,
+    "knv": false,
+    "tp": true
+  },
+  "162": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  },
+  "163": {
+    "fuel": true,
+    "or": false,
+    "knv": true,
+    "tp": false
+  }
+}
