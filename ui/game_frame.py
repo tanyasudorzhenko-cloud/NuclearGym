@@ -22,6 +22,15 @@ COLOR_FOUND = {
 COLOR_FOUND_DEFAULT = "#7f8c8d"
 
 
+def _lives_word(n: int) -> str:
+    """Повертає правильну форму слова 'життя' залежно від числа (1 життя, 2 життя, 5 життів)."""
+    if n % 10 == 1 and n % 100 != 11:
+        return "життя"
+    if 2 <= n % 10 <= 4 and not (12 <= n % 100 <= 14):
+        return "життя"
+    return "життів"
+
+
 class GameFrame(tk.Frame):
     """
     on_back_to_menu() - викликається, коли гравець тисне "У меню" після завершення гри.
@@ -118,6 +127,10 @@ class GameFrame(tk.Frame):
             self.canvas.itemconfig(self.cell_items[cell_id], fill=self._found_color(cell))
         elif not result.already_found:
             self._flash_wrong(cell_id)
+            lives = self.engine.lives
+            self._show_error_popup(
+                f"Щось пішло не так!\nЗалишилося {lives} {_lives_word(lives)}"
+            )
 
         self._refresh_labels()
 
@@ -129,6 +142,25 @@ class GameFrame(tk.Frame):
         item = self.cell_items[cell_id]
         self.canvas.itemconfig(item, fill=COLOR_WRONG_FLASH)
         self.after(250, lambda: self.canvas.itemconfig(item, fill=COLOR_UNKNOWN))
+
+    def _show_error_popup(self, message: str, duration_ms: int = 1000):
+        """Невеличке вікно з помилкою, яке саме закривається через duration_ms."""
+        popup = tk.Toplevel(self)
+        popup.title("Помилка")
+        popup.resizable(False, False)
+        popup.attributes("-topmost", True)
+
+        tk.Label(
+            popup,
+            text=message,
+            font=("Arial", 12),
+            fg="#c0392b",
+            justify="center",
+            padx=25,
+            pady=15,
+        ).pack()
+
+        popup.after(duration_ms, popup.destroy)
 
     def _refresh_labels(self):
         self.lives_label.config(text=f"Життя: {self.engine.lives}")
